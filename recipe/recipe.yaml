@@ -1,5 +1,5 @@
 context:
-  version: "3.1.14"
+  version: "3.1.15"
 
 package:
   name: nodemon
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/nodemon/-/nodemon-${{ version }}.tgz
-  sha256: 6f8851bd80d32526612f6dd6703b65603cef497944a7c081580ae49ce3a2f252
+  sha256: 485a4cc1291095c702d30588d2c906603da5e6a36cc61880804c2711698c526e
 
 build:
   number: 0
